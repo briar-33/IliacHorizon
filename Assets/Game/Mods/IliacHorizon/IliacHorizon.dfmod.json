@@ -1,0 +1,27 @@
+{
+    "ModTitle": "Iliac Bay Enhancements - Horizon",
+    "ModVersion": "0.1.74",
+    "ModAuthor": "briar33",
+    "ContactInfo": "",
+    "DFUnity_Version": "1.1.1",
+    "ModDescription": "Distant terrain, mountain ranges, atmospheric haze, waves and dynamic wind. Optional Dynamic Skies integration adds cloud shadows, moonlight and rotating stars.",
+    "GUID": "fba5e94c-e2b9-432d-a17d-dcddfdac125e",
+    "Files": [
+        "Assets/Game/Mods/IliacHorizon/ValleyFog.cs",
+        "Assets/Game/Mods/IliacHorizon/ValleyFog.shader",
+        "Assets/Game/Mods/IliacHorizon/AdaptiveSurface.cs",
+        "Assets/Game/Mods/IliacHorizon/SamplePalette.shader",
+        "Assets/Game/Mods/IliacHorizon/Horizon.cs",
+        "Assets/Game/Mods/IliacHorizon/EnvironmentSettings.cs",
+        "Assets/Game/Mods/IliacHorizon/CloudShadows.cs",
+        "Assets/Game/Mods/IliacHorizon/CloudMask.shader",
+        "Assets/Game/Mods/IliacHorizon/StarRotation.cs",
+        "Assets/Game/Mods/IliacHorizon/StarRotation.shader",
+        "Assets/Game/Mods/IliacHorizon/DebugFlight.cs",
+        "Assets/Game/Mods/IliacHorizon/IliacHorizon.shader",
+        "Assets/Game/Mods/IliacHorizon/NearSea.cs",
+        "Assets/Game/Mods/IliacHorizon/NearSea.shader",
+        "Assets/Game/Mods/IliacHorizon/modsettings.json"
+    ],
+    "Dependencies": []
+}

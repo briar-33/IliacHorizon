@@ -1,0 +1,254 @@
+{
+  "Version": "1.0",
+  "Sections": [
+    {
+      "Name": "Rendering",
+      "Description": "View distance, haze and wind",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "DistantTerrainEnabled",
+          "Description": "Enable distant terrain outdoors. Changes apply when saved.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "DistantMountains",
+          "Description": "Show mountain ranges beyond the playable map.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "DistantVegetation",
+          "Description": "Show tree silhouettes and woodland shading on distant terrain.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "DisableVanillaDistanceFog",
+          "Description": "Disable technical distance fog in clear or overcast weather. Rain, snow, and heavy fog remain.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "AtmosphericHazeEnabled",
+          "Description": "Apply distant haze in clear or overcast weather when vanilla fog is disabled.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "ClearAirVisibilityKm",
+          "Description": "Clear-air visibility in kilometres (10-800). Lower values make haze denser.",
+          "KeyType": "SliderInt",
+          "Min": 10,
+          "Max": 800,
+          "Value": 800,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        },
+        {
+          "Name": "ValleyFog",
+          "Description": "Morning mist collects in sheltered low ground and river valleys. It clears as the sun rises.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "ValleyFogDensity",
+          "Description": "Morning mist density in percent. Default 100.",
+          "KeyType": "SliderInt",
+          "Min": 0,
+          "Max": 200,
+          "Value": 100,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        },
+        {
+          "Name": "DynamicWind",
+          "Description": "Vary wind, waves, precipitation and supported vegetation. Also drives Dynamic Skies clouds.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        }
+      ]
+    },
+    {
+      "Name": "Water",
+      "Description": "Sea effects while distant terrain is enabled",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "EnhancedWater",
+          "Description": "Turn off to restore native nearby water and plain distant water.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "AnimatedWaves",
+          "Description": "Animate the sea surface and foam.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "Whitecaps",
+          "Description": "Show white crests on open water.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "ShoreFoam",
+          "Description": "Show surf near the shore.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        }
+      ]
+    },
+    {
+      "Name": "DynamicSkies",
+      "Description": "Requires Dynamic Skies enabled. Cloud size and coverage apply in Cloudy weather.",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "RotatingStars",
+          "Description": "Rotate stars around the northern celestial pole with game time and season. Uses the active Dynamic Skies preset.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "CloudyCoverageBoost",
+          "Description": "Expand cloud coverage during Cloudy weather. Zero uses the original preset.",
+          "KeyType": "SliderInt",
+          "Min": 0,
+          "Max": 100,
+          "Value": 0,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        },
+        {
+          "Name": "CloudySizePercent",
+          "Description": "Cloud size during Cloudy weather. 100 uses the original preset.",
+          "KeyType": "SliderInt",
+          "Min": 100,
+          "Max": 250,
+          "Value": 100,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        },
+        {
+          "Name": "CloudShadows",
+          "Description": "Project daytime cloud shadows while exterior sunlight shadows are enabled.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "CloudShadowStrength",
+          "Description": "Maximum reduction in direct sunlight, in percent.",
+          "KeyType": "SliderInt",
+          "Min": 0,
+          "Max": 80,
+          "Value": 40,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        }
+      ]
+    },
+    {
+      "Name": "Debug",
+      "Description": "Flight, moonlight, season and weather tests",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "DebugFlightEnabled",
+          "Description": "Press F7 outdoors to toggle noclip flight. Space rises, Ctrl descends, Shift boosts speed.",
+          "KeyType": "Toggle",
+          "Value": false,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "Moonlight",
+          "Description": "Requires Dynamic Skies. Light the outdoor world from Masser and Secunda according to phase, altitude and weather.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "MoonlightStrength",
+          "Description": "Direct and scattered moonlight intensity in percent.",
+          "KeyType": "SliderInt",
+          "Min": 0,
+          "Max": 200,
+          "Value": 100,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        },
+        {
+          "Name": "MoonlightTest",
+          "Description": "At night simulate a bright full moon high above the horizon, regardless of weather. Lighting only. Requires Moonlight.",
+          "KeyType": "Toggle",
+          "Value": false,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "SeasonPreview",
+          "Description": "Preview terrain and nature without changing time or weather. Stock DFU shares one non-winter tileset.",
+          "KeyType": "MultipleChoice",
+          "Options": [
+            "Auto",
+            "Spring",
+            "Summer",
+            "Fall",
+            "Winter"
+          ],
+          "Value": 0,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.MultipleChoiceKey"
+        },
+        {
+          "Name": "WeatherPreview",
+          "Description": "Force outdoor weather during play. This affects gameplay and saved weather. Auto restores local climate weather.",
+          "KeyType": "MultipleChoice",
+          "Options": [
+            "Auto",
+            "Sunny",
+            "Cloudy",
+            "Overcast",
+            "Fog",
+            "Rain",
+            "Thunder",
+            "Snow"
+          ],
+          "Value": 0,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.MultipleChoiceKey"
+        }
+      ]
+    }
+  ]
+}
