@@ -2,7 +2,7 @@
 
 Extend the horizon in Daggerfall Unity with distant mountains, valley fog, cloud shadows and wind-driven waves.
 
-[View on Nexus Mods](https://www.nexusmods.com/daggerfallunity/mods/1524)
+This repository is a source code archive for development. [Download the ready-to-install mod on Nexus Mods](https://www.nexusmods.com/daggerfallunity/mods/1524).
 
 ## Building from source
 
